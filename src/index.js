@@ -1,17 +1,37 @@
 import React from 'react';
-import ReactDOM from 'react-dom/client';
+import ReactDOM from 'react-dom';
 import './index.css';
 import App from './App';
-import reportWebVitals from './reportWebVitals';
+import LeftSection from './LeftSection';
+import Navs from './Navs';
+import Home from './Home';
+import Services from './Services';
+import Gallery from "./Gallery";
+import Contact from "./Contact";
+import Products from "./Products";
+import Footer from "./Footer";
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
+import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
+
+ReactDOM.render(
   <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+    <Router>
+      <Navs />
+      <div className="content">
+        <Switch>
+          <Route exact path="/" component={Home} />
+          <Route exact path="/services" component={Services} />
+          <Route exact path="/gallery" component={Gallery} />
+          <Route exact path="/contact" component={Contact} />
+          <Route exact path="/products" component={Products} />
+          <Route exact path="/door" component={LeftSection} />
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+
+          {/* Add more routes for other pages */}
+        </Switch>
+      </div>
+
+    </Router>
+  </React.StrictMode>,
+  document.getElementById('root')
+);

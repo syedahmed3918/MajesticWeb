@@ -1,0 +1,50 @@
+.navs {
+  background-color: #000000;
+}
+
+.App-header {
+  /* Place your header styles here */
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #000000;
+}
+
+.navbar a {
+  color: #ffd700;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+.navbar-logo-text {
+  color: #ffd700;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.navbar-tabs li {
+  display: inline;
+  list-style-type: none;
+}
+
+.navbar-tabs li:last-child {
+  margin-right: 0;
+}
+
+.navbar-tabs li a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar-tabs li a:hover {
+  color: #ffffff;
+}
+
+.navbar-tabs li a:active {
+  color: #ffd700;
+}

@@ -1,0 +1,26 @@
+.mainss {
+  height: 150vh;
+  width: 100%;
+  overflow-y: auto;
+}
+
+.page {
+  width: 50%;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+
+.left {
+  position: absolute;
+  left: 25%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.right {
+  position: absolute;
+  right: 25%;
+  top: 50%;
+  transform: translate(50%, -50%);
+
+}
